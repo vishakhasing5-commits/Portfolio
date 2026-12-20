@@ -1,0 +1,77 @@
+@import "tailwindcss";
+
+@theme inline {
+  /* Exact Brand Color Palette */
+  --color-bg: #070C1E;
+  --color-midnight: #070C1E;
+  --color-indigo-deep: #2B2692;
+  --color-lavender: #A48CFA;
+  --color-cool-grey: #E4E9F2;
+  --color-warm-white: #F8F8FB;
+
+  /* Custom Local Fonts */
+  --font-sans: var(--font-aileron), sans-serif;
+  --font-heading: var(--font-aseno), serif;
+  --font-hindi: var(--font-aakar), serif;
+  --font-jp: var(--font-naganoshi), serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  background-color: #070C1E;
+  color: #F8F8FB;
+  font-family: var(--font-aileron), sans-serif;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+::selection {
+  background-color: #A48CFA;
+  color: #070C1E;
+}
+
+/* Glassmorphism Cards */
+.glass-card {
+  background: rgba(7, 12, 30, 0.42);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1px solid rgba(228, 233, 242, 0.14);
+  box-shadow: 0 10px 32px rgba(7, 12, 30, 0.45);
+}
+
+/* Glowy Purple Arc Behind Portrait */
+.hero-purple-arc {
+  background: radial-gradient(
+    ellipse at 50% 0%,
+    rgba(164, 140, 250, 0.55) 0%,
+    rgba(43, 38, 146, 0.48) 38%,
+    rgba(7, 12, 30, 0) 74%
+  );
+  border-top: 1.5px solid rgba(164, 140, 250, 0.5);
+  box-shadow:
+    0 -12px 60px rgba(164, 140, 250, 0.35),
+    inset 0 24px 70px rgba(164, 140, 250, 0.25);
+}
+
+/* Ambient Soft Glow */
+.hero-ambient-glow {
+  background: radial-gradient(
+    circle,
+    rgba(164, 140, 250, 0.28) 0%,
+    rgba(43, 38, 146, 0.22) 45%,
+    rgba(7, 12, 30, 0) 72%
+  );
+}
+
+/* Brand Gradient Text (Soft Lavender -> Deep Indigo) */
+.purple-gradient-text {
+  background: linear-gradient(135deg, #A48CFA 15%, #2B2692 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  display: inline-block;
+}
