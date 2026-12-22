@@ -43,6 +43,7 @@ export default async function SingleProjectPage({ params }: ProjectPageProps) {
   return (
     <main className="bg-midnight text-warm-white">
       <ProjectCaseStudy project={project} relatedProjects={relatedProjects} />
+      
     </main>
   );
 }

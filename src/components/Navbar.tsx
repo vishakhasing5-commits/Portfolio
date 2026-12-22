@@ -6,9 +6,8 @@ import { usePathname } from "next/navigation";
 
 const NAV_ITEMS = [
   { label: "Home", href: "/" },
+  { label: "About", href: "/about" },
   { label: "Portfolio", href: "/portfolio" },
-  { label: "Services", href: "/#skills" },
-  { label: "Contact", href: "/#contact" },
 ];
 
 export default function Navbar() {
@@ -23,7 +22,6 @@ export default function Navbar() {
     return () => window.removeEventListener("scroll", onScroll);
   }, []);
 
-  // Close mobile menu on route change
   useEffect(() => {
     setMenuOpen(false);
   }, [pathname]);
@@ -31,7 +29,9 @@ export default function Navbar() {
   return (
     <header
       className={`fixed top-0 inset-x-0 z-50 transition-all duration-300 ${
-        scrolled ? "py-2.5 sm:py-3 px-4 sm:px-6 lg:px-10" : "py-4 sm:py-5 px-5 sm:px-8 lg:px-14"
+        scrolled
+          ? "py-2.5 sm:py-3 px-4 sm:px-6 lg:px-10"
+          : "py-4 sm:py-5 px-5 sm:px-8 lg:px-14"
       }`}
     >
       <nav
@@ -42,18 +42,18 @@ export default function Navbar() {
             : "px-1 py-1 bg-transparent border border-transparent"
         }`}
       >
-      {/* ================= BRAND / SIGNATURE ================= */}
-<Link
-  href="/"
-  className="group flex items-center focus:outline-none"
-  aria-label="Vishakha Home"
->
-  <img
-    src="/assets/Sign/Sign.svg"
-    alt="Vishakha Signature"
-    className="h-9 sm:h-11 w-auto object-contain transition-all duration-300 group-hover:scale-105 group-hover:drop-shadow-[0_0_14px_rgba(164,140,250,0.65)]"
-  />
-</Link>
+        {/* ================= BRAND / SIGNATURE ================= */}
+        <Link
+          href="/"
+          className="group flex items-center focus:outline-none"
+          aria-label="Vishakha Home"
+        >
+          <img
+            src="/assets/Sign/Sign.svg"
+            alt="Vishakha Signature"
+            className="h-9 sm:h-11 w-auto object-contain transition-all duration-300 group-hover:scale-105 group-hover:drop-shadow-[0_0_14px_rgba(164,140,250,0.65)]"
+          />
+        </Link>
 
         {/* ================= DESKTOP NAV LINKS ================= */}
         <ul className="hidden lg:flex items-center gap-8 xl:gap-10">
@@ -61,8 +61,10 @@ export default function Navbar() {
             const isActive =
               item.href === "/"
                 ? pathname === "/"
+                : item.href === "/about"
+                ? pathname === "/about"
                 : item.href === "/portfolio"
-                ? pathname === "/portfolio"
+                ? pathname.startsWith("/portfolio")
                 : false;
 
             return (
@@ -87,7 +89,7 @@ export default function Navbar() {
           })}
         </ul>
 
-        {/* ================= RIGHT ACTIONS (SOCIALS + RESUME BUTTON) ================= */}
+        {/* ================= RIGHT ACTIONS (SOCIALS + CONTACT BUTTON) ================= */}
         <div className="hidden lg:flex items-center gap-3">
           {/* Social Icons */}
           <div className="flex items-center gap-2 pr-3 border-r border-cool-grey/15">
@@ -159,15 +161,15 @@ export default function Navbar() {
             </a>
           </div>
 
-          {/* Primary Resume CTA Button */}
-          <a
-            href="/assets/resume.pdf"
-            download
+          {/* Primary Contact CTA Button */}
+          <Link
+            href="/#contact"
             className="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-gradient-to-r from-lavender to-indigo-deep text-warm-white font-sans text-sm font-medium tracking-wide shadow-[0_6px_22px_rgba(164,140,250,0.35)] transition-all duration-300 hover:scale-[1.03] hover:shadow-[0_10px_28px_rgba(164,140,250,0.52)]"
           >
+            <span>Contact</span>
             <svg
-              width="15"
-              height="15"
+              width="14"
+              height="14"
               viewBox="0 0 24 24"
               fill="none"
               stroke="currentColor"
@@ -175,12 +177,10 @@ export default function Navbar() {
               strokeLinecap="round"
               strokeLinejoin="round"
             >
-              <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
-              <polyline points="7 10 12 15 17 10" />
-              <line x1="12" y1="15" x2="12" y2="3" />
+              <line x1="7" y1="17" x2="17" y2="7" />
+              <polyline points="7 7 17 7 17 17" />
             </svg>
-            <span>Resume</span>
-          </a>
+          </Link>
         </div>
 
         {/* ================= MOBILE HAMBURGER BUTTON ================= */}
@@ -216,8 +216,10 @@ export default function Navbar() {
               const isActive =
                 item.href === "/"
                   ? pathname === "/"
+                  : item.href === "/about"
+                  ? pathname === "/about"
                   : item.href === "/portfolio"
-                  ? pathname === "/portfolio"
+                  ? pathname.startsWith("/portfolio")
                   : false;
 
               return (
@@ -239,14 +241,15 @@ export default function Navbar() {
           </ul>
 
           <div className="pt-3 border-t border-cool-grey/15 flex items-center justify-between gap-3">
-            <a
-              href="/assets/resume.pdf"
-              download
+            <Link
+              href="/#contact"
+              onClick={() => setMenuOpen(false)}
               className="flex-1 inline-flex items-center justify-center gap-2 py-2.5 rounded-full bg-gradient-to-r from-lavender to-indigo-deep text-warm-white font-sans text-sm font-medium shadow-[0_6px_20px_rgba(164,140,250,0.35)]"
             >
+              <span>Contact Me</span>
               <svg
-                width="15"
-                height="15"
+                width="14"
+                height="14"
                 viewBox="0 0 24 24"
                 fill="none"
                 stroke="currentColor"
@@ -254,12 +257,10 @@ export default function Navbar() {
                 strokeLinecap="round"
                 strokeLinejoin="round"
               >
-                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
-                <polyline points="7 10 12 15 17 10" />
-                <line x1="12" y1="15" x2="12" y2="3" />
+                <line x1="7" y1="17" x2="17" y2="7" />
+                <polyline points="7 7 17 7 17 17" />
               </svg>
-              <span>Download Resume</span>
-            </a>
+            </Link>
           </div>
         </div>
       </div>
