@@ -29,7 +29,7 @@ export interface PortfolioProject {
       role: "Brand Designer & Art Director",
       client: "Aura Digital Studio",
       featured: true,
-      image: "/assets/projects/samples/1.jpg",
+      image: "/assets/Projects/Samples/1.jpg",
       summary:
         "Complete visual identity, typography system, and launch campaign crafted for a modern digital-first studio.",
       challenge:
@@ -39,9 +39,9 @@ export interface PortfolioProject {
       deliverables: ["Brand Identity", "Typography System", "Social Kit", "Brand Guidelines"],
       tools: ["Illustrator", "Photoshop", "Figma"],
       gallery: [
-        "/assets/projects/samples/1.jpg",
-        "/assets/projects/samples/2.jpg",
-        "/assets/projects/samples/3.jpg",
+        "/assets/Projects/Samples/1.jpg",
+        "/assets/Projects/Samples/2.jpg",
+        "/assets/Projects/Samples/3.jpg",
       ],
       liveUrl: "#",
     },
@@ -55,7 +55,7 @@ export interface PortfolioProject {
       role: "Visual Designer",
       client: "Lumen Skincare",
       featured: false, // Appears in "More in Branding" on single-project page
-      image: "/assets/projects/samples/3.jpg",
+      image: "/assets/Projects/Samples/3.jpg",
       summary:
         "Tactile luxury packaging and print collateral designed for an organic botanical skincare line.",
       challenge:
@@ -65,8 +65,8 @@ export interface PortfolioProject {
       deliverables: ["Packaging Design", "Print Prepress", "Product Mockups"],
       tools: ["Illustrator", "Photoshop"],
       gallery: [
-        "/assets/projects/samples/3.jpg",
-        "/assets/projects/samples/1.jpg",
+        "/assets/Projects/Samples/3.jpg",
+        "/assets/Projects/Samples/1.jpg",
       ],
       liveUrl: "#",
     },
@@ -80,7 +80,7 @@ export interface PortfolioProject {
       role: "Lead UI/UX Designer",
       client: "Guardian Labs",
       featured: true,
-      image: "/assets/projects/samples/2.jpg",
+      image: "/assets/Projects/Samples/2.jpg",
       summary:
         "Cinematic dark-mode mobile experience balancing visual depth, fluid navigation, and micro-interactions.",
       challenge:
@@ -90,9 +90,9 @@ export interface PortfolioProject {
       deliverables: ["UX Research", "Wireframes", "Design System", "Interactive Prototype"],
       tools: ["Figma", "After Effects"],
       gallery: [
-        "/assets/projects/samples/2.jpg",
-        "/assets/projects/samples/4.jpg",
-        "/assets/projects/samples/5.jpg",
+        "/assets/Projects/Samples/2.jpg",
+        "/assets/Projects/Samples/4.jpg",
+        "/assets/Projects/Samples/5.jpg",
       ],
       liveUrl: "#",
     },
@@ -106,7 +106,7 @@ export interface PortfolioProject {
       role: "Product Designer",
       client: "Pulse Media",
       featured: false, // Appears in "More in UI / UX"
-      image: "/assets/projects/samples/5.jpg",
+      image: "/assets/Projects/Samples/5.jpg",
       summary:
         "Streamlined analytics and content scheduling mobile interface built for independent creators.",
       challenge:
@@ -115,7 +115,7 @@ export interface PortfolioProject {
         "Crafted a swipeable card-based dashboard with clear visual cues and one-tap campaign scheduling.",
       deliverables: ["Mobile UI", "Component Library", "Usability Testing"],
       tools: ["Figma"],
-      gallery: ["/assets/projects/samples/5.jpg", "/assets/projects/samples/2.jpg"],
+      gallery: ["/assets/Projects/Samples/5.jpg", "/assets/Projects/Samples/2.jpg"],
       liveUrl: "#",
     },
     {
@@ -128,7 +128,7 @@ export interface PortfolioProject {
       role: "Creative Developer",
       client: "Kinetix Interactive",
       featured: true,
-      image: "/assets/projects/samples/4.jpg",
+      image: "/assets/Projects/Samples/4.jpg",
       summary:
         "High-performance Next.js & GSAP experience engineered for 60fps scroll choreography and responsive storytelling.",
       challenge:
@@ -138,8 +138,8 @@ export interface PortfolioProject {
       deliverables: ["Frontend Architecture", "GSAP Choreography", "Responsive UI"],
       tools: ["Next.js", "GSAP", "Tailwind CSS"],
       gallery: [
-        "/assets/projects/samples/4.jpg",
-        "/assets/projects/samples/6.jpg",
+        "/assets/Projects/Samples/4.jpg",
+        "/assets/Projects/Samples/6.jpg",
       ],
       liveUrl: "#",
     },
@@ -153,7 +153,7 @@ export interface PortfolioProject {
       role: "Motion Designer",
       client: "Velvet Collective",
       featured: true,
-      image: "/assets/projects/samples/6.jpg",
+      image: "/assets/Projects/Samples/6.jpg",
       summary:
         "Kinetic typography and product launch reels built to stop the scroll and elevate brand recall.",
       challenge:
@@ -162,7 +162,7 @@ export interface PortfolioProject {
         "Combined snappy rhythmic cuts, custom 3D transitions, and bold kinetic type synced to sound design.",
       deliverables: ["Launch Reel", "Kinetic Type", "Social Cutdowns"],
       tools: ["After Effects", "Premiere Pro"],
-      gallery: ["/assets/projects/samples/6.jpg", "/assets/projects/samples/1.jpg"],
+      gallery: ["/assets/Projects/Samples/6.jpg", "/assets/Projects/Samples/1.jpg"],
       liveUrl: "#",
     },
   ];

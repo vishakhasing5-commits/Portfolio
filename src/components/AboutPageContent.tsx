@@ -23,7 +23,7 @@ const HERO_DECK = [
     hideOnXs: true,
   },
   {
-    src: "/assets/Projects/samples/1.jpg",
+    src: "/assets/Projects/Samples/1.jpg",
     alt: "Visual identity craft",
     rotate: -6,
     y: 10,
@@ -39,7 +39,7 @@ const HERO_DECK = [
     hideOnXs: false,
   },
   {
-    src: "/assets/Projects/samples/2.jpg",
+    src: "/assets/Projects/Samples/2.jpg",
     alt: "UI/UX dark realm",
     rotate: 6,
     y: 10,
@@ -47,7 +47,7 @@ const HERO_DECK = [
     hideOnXs: false,
   },
   {
-    src: "/assets/Projects/samples/4.jpg",
+    src: "/assets/Projects/Samples/4.jpg",
     alt: "Motion & code craft",
     rotate: 12,
     y: 22,
@@ -841,7 +841,7 @@ export default function AboutPageContent() {
             <div className="group relative w-[230px] sm:w-[265px] bg-[#ECEAF5] p-3 pb-9 rounded-lg shadow-[0_24px_60px_rgba(0,0,0,0.85)] rotate-3 sm:rotate-6 sm:-ml-8 sm:mt-10 transition-transform duration-350 hover:rotate-0 hover:scale-105 hover:z-20">
               <div className="aspect-square w-full overflow-hidden rounded bg-midnight">
                 <img
-                  src="/assets/Projects/samples/3.jpg"
+                  src="/assets/Projects/Samples/3.jpg"
                   alt="Design & Code Polaroid"
                   className="w-full h-full object-cover"
                 />
