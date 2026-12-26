@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import localFont from "next/font/local";
 import "./globals.css";
 import SmoothScroll from "@/components/SmoothScroll";
+import Preloader from "@/components/Preloader";
 import Navbar from "@/components/Navbar";
 
 const aileron = localFont({
@@ -45,6 +46,7 @@ export default function RootLayout({
       className={`${aileron.variable} ${aseno.variable} ${aakar.variable} ${naganoshi.variable}`}
     >
       <body className="bg-bg text-warm-white antialiased">
+        <Preloader />
         <SmoothScroll>
           <Navbar />
           {children}

@@ -163,7 +163,7 @@ export default function Navbar() {
 
           {/* Primary Contact CTA Button */}
           <Link
-            href="/#contact"
+            href="/contact"
             className="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-gradient-to-r from-lavender to-indigo-deep text-warm-white font-sans text-sm font-medium tracking-wide shadow-[0_6px_22px_rgba(164,140,250,0.35)] transition-all duration-300 hover:scale-[1.03] hover:shadow-[0_10px_28px_rgba(164,140,250,0.52)]"
           >
             <span>Contact</span>
@@ -242,7 +242,7 @@ export default function Navbar() {
 
           <div className="pt-3 border-t border-cool-grey/15 flex items-center justify-between gap-3">
             <Link
-              href="/#contact"
+              href="/contact"
               onClick={() => setMenuOpen(false)}
               className="flex-1 inline-flex items-center justify-center gap-2 py-2.5 rounded-full bg-gradient-to-r from-lavender to-indigo-deep text-warm-white font-sans text-sm font-medium shadow-[0_6px_20px_rgba(164,140,250,0.35)]"
             >
