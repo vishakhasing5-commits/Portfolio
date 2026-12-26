@@ -57,10 +57,10 @@ export default function ContactPageContent() {
   const [istTime, setIstTime] = useState<string>("");
 
   const currentChibi = submitted
-    ? "/assets/chibi/Happy.webp"
+    ? "/assets/Chibi/Happy.webp"
     : isTyping
-    ? "/assets/chibi/Magic.webp"
-    : "/assets/chibi/Wave.webp";
+    ? "/assets/Chibi/Magic.webp"
+    : "/assets/Chibi/Wave.webp";
 
   // 1. Live Delhi (IST) Clock
   useEffect(() => {
@@ -241,7 +241,7 @@ export default function ContactPageContent() {
             {submitted ? (
               <div className="py-10 sm:py-14 px-5 sm:px-8 rounded-[24px] sm:rounded-[28px] border border-lavender/30 bg-[#0A1026]/65 text-center flex flex-col items-center space-y-4 sm:space-y-5">
                 <img
-                  src="/assets/chibi/Happy.webp"
+                  src="/assets/Chibi/Happy.webp"
                   alt="Message Sent"
                   className="w-20 h-20 sm:w-28 sm:h-28 object-contain drop-shadow-[0_0_28px_rgba(164,140,250,0.5)]"
                 />

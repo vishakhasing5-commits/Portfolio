@@ -362,7 +362,7 @@ export default function Hero() {
             }}
           >
             <img
-              src="/assets/images/holdingIPad.png"
+              src="/assets/Images/holdingIPad.png"
               alt="Vishakha Portrait"
               className="w-full h-full object-contain object-bottom drop-shadow-[0_20px_40px_rgba(7,12,30,0.9)]"
             />

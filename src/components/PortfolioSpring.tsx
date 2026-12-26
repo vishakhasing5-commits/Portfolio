@@ -53,7 +53,7 @@ const chibiImgRef = useRef<HTMLImageElement>(null);
     setTransitionProject(null);
     window.scrollTo(0, 0);
 
-    ["/assets/chibi/Falling2.webp", "/assets/chibi/Falling.webp"].forEach(
+    ["/assets/Chibi/Falling2.webp", "/assets/Chibi/Falling.webp"].forEach(
       (src) => {
         const img = new Image();
         img.src = src;
@@ -268,7 +268,7 @@ const chibiImgRef = useRef<HTMLImageElement>(null);
           className="pointer-events-none absolute inset-[-4%] w-[108%] h-[108%] z-0 will-change-transform"
         >
           <img
-            src="/assets/images/delusional-jungle.png"
+            src="/assets/Images/night-bg"
             alt=""
             className="w-full h-full object-cover opacity-80"
           />
@@ -343,8 +343,8 @@ const chibiImgRef = useRef<HTMLImageElement>(null);
   ref={chibiImgRef}
   src={
     isFastFalling
-      ? "/assets/chibi/Falling.webp"
-      : "/assets/chibi/Falling2.webp"
+      ? "/assets/Chibi/Falling.webp"
+      : "/assets/Chibi/Falling2.webp"
   }
   alt="Vishakha falling dreamily through her portfolio"
   className="w-full h-auto object-contain drop-shadow-[0_0_45px_rgba(164,140,250,0.55)] will-change-transform"

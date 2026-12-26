@@ -388,7 +388,7 @@ export default function About() {
               }}
             >
               <img
-                src="/assets/images/fingersOnFace.png"
+                src="/assets/Images/fingersOnFace.png"
                 alt="Vishakha Portrait"
                 className="w-full h-full object-contain object-bottom drop-shadow-[0_20px_45px_rgba(7,12,30,0.85)]"
               />

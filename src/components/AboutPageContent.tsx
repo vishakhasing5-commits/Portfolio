@@ -15,7 +15,7 @@ const MORPH_WORDS = [
 
 const HERO_DECK = [
   {
-    src: "/assets/images/about-hero-portrait.png",
+    src: "/assets/Images/standingPose.png",
     alt: "Vishakha in the delusional jungle",
     rotate: -12,
     y: 22,
@@ -23,7 +23,7 @@ const HERO_DECK = [
     hideOnXs: true,
   },
   {
-    src: "/assets/projects/samples/1.jpg",
+    src: "/assets/Projects/samples/1.jpg",
     alt: "Visual identity craft",
     rotate: -6,
     y: 10,
@@ -31,7 +31,7 @@ const HERO_DECK = [
     hideOnXs: false,
   },
   {
-    src: "/assets/images/fingersOnFace.png",
+    src: "/assets/Images/fingersOnFace.png",
     alt: "Vishakha portrait",
     rotate: 0,
     y: 0,
@@ -39,7 +39,7 @@ const HERO_DECK = [
     hideOnXs: false,
   },
   {
-    src: "/assets/projects/samples/2.jpg",
+    src: "/assets/Projects/samples/2.jpg",
     alt: "UI/UX dark realm",
     rotate: 6,
     y: 10,
@@ -47,7 +47,7 @@ const HERO_DECK = [
     hideOnXs: false,
   },
   {
-    src: "/assets/projects/samples/4.jpg",
+    src: "/assets/Projects/samples/4.jpg",
     alt: "Motion & code craft",
     rotate: 12,
     y: 22,
@@ -87,7 +87,7 @@ const SPINE_SHELF = [
     subtitle: "Peak framing & lore",
     color: "from-[#4C1D95] to-[#2E1065]",
     accent: "border-lavender/50",
-    chibi: "/assets/chibi/WatchingAnime.webp",
+    chibi: "/assets/Chibi/WatchingAnime.webp",
   },
   {
     id: "football",
@@ -95,7 +95,7 @@ const SPINE_SHELF = [
     subtitle: "Locked-in discipline",
     color: "from-[#1E3A8A] to-[#172554]",
     accent: "border-sky-400/50",
-    chibi: "/assets/chibi/Football.webp",
+    chibi: "/assets/Chibi/Football.webp",
   },
   {
     id: "music",
@@ -103,7 +103,7 @@ const SPINE_SHELF = [
     subtitle: "3 AM flow state",
     color: "from-[#581C87] to-[#3B0764]",
     accent: "border-fuchsia-400/50",
-    chibi: "/assets/chibi/ListeningMusic.webp",
+    chibi: "/assets/Chibi/ListeningMusic.webp",
   },
   {
     id: "story",
@@ -111,7 +111,7 @@ const SPINE_SHELF = [
     subtitle: "Delusional jungle",
     color: "from-[#312E81] to-[#1E1B4B]",
     accent: "border-indigo-400/50",
-    chibi: "/assets/chibi/Magic.webp",
+    chibi: "/assets/Chibi/Magic.webp",
   },
 ];
 
@@ -122,7 +122,7 @@ const JOURNEY_CARDS = [
     role: "Multidisciplinary Designer & Creative Dev",
     company: "Freelance & Studio Collabs",
     period: "2025 – Present • Delhi, IN",
-    chibi: "/assets/chibi/Magic.webp",
+    chibi: "/assets/Chibi/Magic.webp",
     bullets: [
       "Cooking up high-contrast dark-mode portfolios, brand systems, and interactive web realms that actually hit different.",
       "Choreographing 60fps GSAP scroll timelines, 3D helix archives, and silky micro-interactions.",
@@ -136,7 +136,7 @@ const JOURNEY_CARDS = [
     role: "Visual & Motion Designer",
     company: "Creative Projects & Digital Brands",
     period: "2024 – 2025 • Remote",
-    chibi: "/assets/chibi/Run.webp",
+    chibi: "/assets/Chibi/Run.webp",
     bullets: [
       "Crafted bold brand identities, social campaign kits, and kinetic launch reels built to stop the doomscroll.",
       "Shipped responsive UI prototypes and reusable component libraries for web & mobile apps.",
@@ -149,7 +149,7 @@ const JOURNEY_CARDS = [
     role: "Design, Motion & Creative Engineering",
     company: "Self-Driven Craft & Academic Studies",
     period: "2023 – Present • Delhi, IN",
-    chibi: "/assets/chibi/Wink.webp",
+    chibi: "/assets/Chibi/Wink.webp",
     bullets: [
       "Blending computer applications, frontend architecture, 3D visuals, and editorial storytelling into one toolkit.",
       "Constantly experimenting with new shaders, motion curves, and interactive web patterns.",
@@ -303,7 +303,7 @@ const JOURNEY_CARDS = [
   
           {/* DEFAULT OVERLAY: Your Chibi Character */}
           <image
-            href="/assets/chibi/Wave.webp"
+            href="/assets/Chibi/Wave.webp"
             width="100%"
             height="100%"
             preserveAspectRatio="xMidYMax meet"
@@ -313,7 +313,7 @@ const JOURNEY_CARDS = [
           <g mask="url(#reveal-real-mask)">
             <rect width="100%" height="100%" fill="#070C1E" />
             <image
-              href="/assets/images/fingersOnFace.png"
+              href="/assets/Images/fingersOnFace.png"
               width="100%"
               height="100%"
               preserveAspectRatio="xMidYMax meet"
@@ -650,7 +650,7 @@ export default function AboutPageContent() {
                   <span className="animate-ping absolute w-14 h-14 rounded-full bg-lavender/35" />
                   <div className="relative w-12 h-12 rounded-full bg-midnight border-2 border-lavender p-1 shadow-[0_0_24px_rgba(164,140,250,0.7)]">
                     <img
-                      src="/assets/chibi/Happy.webp"
+                      src="/assets/Chibi/Happy.webp"
                       alt="Vishakha in Delhi"
                       className="w-full h-full object-contain"
                     />
@@ -823,7 +823,7 @@ export default function AboutPageContent() {
             <div className="group relative w-[230px] sm:w-[265px] bg-[#ECEAF5] p-3 pb-9 rounded-lg shadow-[0_24px_60px_rgba(0,0,0,0.85)] -rotate-3 sm:-rotate-6 transition-transform duration-350 hover:rotate-0 hover:scale-105 hover:z-20">
               <div className="aspect-square w-full overflow-hidden rounded bg-midnight">
                 <img
-                  src="/assets/images/about-hero-portrait.png"
+                  src="/assets/Images/standingPose.png"
                   alt="Creative Realm Polaroid"
                   className="w-full h-full object-cover"
                 />
@@ -832,7 +832,7 @@ export default function AboutPageContent() {
                 Delusional Jungle Era ✦
               </span>
               <img
-                src="/assets/chibi/Wink.webp"
+                src="/assets/Chibi/Wink.webp"
                 alt="Wink Chibi Sticker"
                 className="absolute -bottom-4 -left-4 w-11 h-11 sm:w-12 sm:h-12 object-contain drop-shadow-md"
               />
@@ -841,7 +841,7 @@ export default function AboutPageContent() {
             <div className="group relative w-[230px] sm:w-[265px] bg-[#ECEAF5] p-3 pb-9 rounded-lg shadow-[0_24px_60px_rgba(0,0,0,0.85)] rotate-3 sm:rotate-6 sm:-ml-8 sm:mt-10 transition-transform duration-350 hover:rotate-0 hover:scale-105 hover:z-20">
               <div className="aspect-square w-full overflow-hidden rounded bg-midnight">
                 <img
-                  src="/assets/projects/samples/3.jpg"
+                  src="/assets/Projects/samples/3.jpg"
                   alt="Design & Code Polaroid"
                   className="w-full h-full object-cover"
                 />
@@ -850,7 +850,7 @@ export default function AboutPageContent() {
                 3 AM Locked-In Builds ⚡
               </span>
               <img
-                src="/assets/chibi/Magic.webp"
+                src="/assets/Chibi/Magic.webp"
                 alt="Magic Chibi Sticker"
                 className="absolute -top-5 -right-4 w-11 h-11 sm:w-12 sm:h-12 object-contain drop-shadow-md"
               />
@@ -861,7 +861,7 @@ export default function AboutPageContent() {
           <div className="rounded-[28px] sm:rounded-[32px] bg-gradient-to-br from-lavender via-[#7C5CFF] to-indigo-deep p-6 sm:p-11 flex flex-col sm:flex-row items-center justify-between gap-6 shadow-[0_24px_80px_rgba(164,140,250,0.28)]">
             <div className="flex flex-col sm:flex-row items-center gap-4 sm:gap-5 text-center sm:text-left">
               <img
-                src="/assets/chibi/Happy.webp"
+                src="/assets/Chibi/Happy.webp"
                 alt="Happy Vishakha Chibi"
                 className="w-16 h-16 sm:w-20 sm:h-20 object-contain drop-shadow-[0_10px_20px_rgba(0,0,0,0.35)]"
               />

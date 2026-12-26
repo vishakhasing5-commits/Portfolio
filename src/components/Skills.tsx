@@ -19,7 +19,7 @@ const SKILLS: SkillItem[] = [
     title: "Designing Content\nThat Stops the Scroll.",
     description:
       "From high-converting social media creatives to eye-catching promotional campaigns, every design is crafted to capture attention within seconds while staying true to the brand's identity and message.",
-    image: "/assets/projects/samples/1.jpg",
+    image: "/assets/Projects/samples/1.jpg",
     projectUrl: "#showcase",
     exploreUrl: "#showcase",
   },
@@ -28,7 +28,7 @@ const SKILLS: SkillItem[] = [
     title: "Crafting Interfaces\nBuilt for Humans.",
     description:
       "Clean, intuitive UI/UX systems designed for web and mobile products. Every layout balances visual hierarchy, accessibility, and micro-interactions to turn casual visitors into loyal users.",
-    image: "/assets/projects/samples/2.jpg",
+    image: "/assets/Projects/samples/2.jpg",
     projectUrl: "#showcase",
     exploreUrl: "#showcase",
   },
@@ -37,7 +37,7 @@ const SKILLS: SkillItem[] = [
     title: "Building Brands\nPeople Remember.",
     description:
       "From typography and color architecture to complete visual guidelines, I shape cohesive brand identities that communicate clarity, personality, and authority across every touchpoint.",
-    image: "/assets/projects/samples/3.jpg",
+    image: "/assets/Projects/samples/3.jpg",
     projectUrl: "#showcase",
     exploreUrl: "#showcase",
   },
@@ -46,7 +46,7 @@ const SKILLS: SkillItem[] = [
     title: "Engineering Code\nWith Creative Flair.",
     description:
       "Translating ambitious designs into fast, responsive, and production-ready web experiences using modern frameworks, fluid layouts, and performance-first architecture.",
-    image: "/assets/projects/samples/4.jpg",
+    image: "/assets/Projects/samples/4.jpg",
     projectUrl: "#showcase",
     exploreUrl: "#showcase",
   },
@@ -55,7 +55,7 @@ const SKILLS: SkillItem[] = [
     title: "Bringing Stories\nAlive in Motion.",
     description:
       "Purposeful GSAP choreography, scroll-driven narratives, and interactive animations that guide attention and give digital products a memorable, cinematic feel.",
-    image: "/assets/projects/samples/5.jpg",
+    image: "/assets/Projects/samples/5.jpg",
     projectUrl: "#showcase",
     exploreUrl: "#showcase",
   },

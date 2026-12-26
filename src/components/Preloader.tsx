@@ -11,25 +11,25 @@ const MILESTONES = [
   {
     target: 25,
     greeting: "HELLO",
-    image: "/assets/chibi/Wave.webp",
+    image: "/assets/Chibi/Wave.webp",
     alt: "Vishakha Wave Chibi",
   },
   {
     target: 50,
     greeting: "नमस्ते",
-    image: "/assets/chibi/Run.webp",
+    image: "/assets/Chibi/Run.webp",
     alt: "Vishakha Run Chibi",
   },
   {
     target: 75,
     greeting: "OLÁ",
-    image: "/assets/chibi/Magic.webp",
+    image: "/assets/Chibi/Magic.webp",
     alt: "Vishakha Magic Chibi",
   },
   {
     target: 100,
     greeting: "こんにちは",
-    image: "/assets/chibi/Happy.webp",
+    image: "/assets/Chibi/Happy.webp",
     alt: "Vishakha Happy Chibi",
   },
 ];

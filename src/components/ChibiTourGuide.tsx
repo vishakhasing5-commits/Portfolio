@@ -20,19 +20,19 @@ type ChibiPose =
   | "Shocked";
 
 const CHIBI_IMAGES: Record<ChibiPose, string> = {
-  Wave: "/assets/chibi/Wave.webp",
-  Run: "/assets/chibi/Run.webp",
-  Football: "/assets/chibi/Football.webp",
-  Hide: "/assets/chibi/Hide.webp",
-  Hide2: "/assets/chibi/Hide2.webp",
-  Falling: "/assets/chibi/Falling.webp",
-  Falling2: "/assets/chibi/Falling2.webp",
-  Magic: "/assets/chibi/Magic.webp",
-  Happy: "/assets/chibi/Happy.webp",
-  Wink: "/assets/chibi/Wink.webp",
-  ListeningMusic: "/assets/chibi/ListeningMusic.webp",
-  WatchingAnime: "/assets/chibi/WatchingAnime.webp",
-  Shocked: "/assets/chibi/Shocked.webp",
+  Wave: "/assets/Chibi/Wave.webp",
+  Run: "/assets/Chibi/Run.webp",
+  Football: "/assets/Chibi/Football.webp",
+  Hide: "/assets/Chibi/Hide.webp",
+  Hide2: "/assets/Chibi/Hide2.webp",
+  Falling: "/assets/Chibi/Falling.webp",
+  Falling2: "/assets/Chibi/Falling2.webp",
+  Magic: "/assets/Chibi/Magic.webp",
+  Happy: "/assets/Chibi/Happy.webp",
+  Wink: "/assets/Chibi/Wink.webp",
+  ListeningMusic: "/assets/Chibi/ListeningMusic.webp",
+  WatchingAnime: "/assets/Chibi/WatchingAnime.webp",
+  Shocked: "/assets/Chibi/Shocked.webp",
 };
 
 const SECTION_SCRIPTS: Record<string, { pose: ChibiPose; line: string }> = {
