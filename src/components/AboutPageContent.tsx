@@ -31,7 +31,7 @@ const HERO_DECK = [
     hideOnXs: false,
   },
   {
-    src: "/assets/Images/fingersOnFace.png",
+    src: "/assets/Images/standingPose.png",
     alt: "Vishakha portrait",
     rotate: 0,
     y: 0,
@@ -313,7 +313,7 @@ const JOURNEY_CARDS = [
           <g mask="url(#reveal-real-mask)">
             <rect width="100%" height="100%" fill="#070C1E" />
             <image
-              href="/assets/Images/fingersOnFace.png"
+              href="/assets/Images/standingPose.png"
               width="100%"
               height="100%"
               preserveAspectRatio="xMidYMax meet"
